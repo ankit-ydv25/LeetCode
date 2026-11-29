@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-23T10:52:37.317Z",
+  "updatedAt": "2026-11-29T13:48:00.801Z",
   "problems": [
     {
       "frontendId": "26",
@@ -524,6 +524,26 @@
           "path": "ankit-ydv25/1732-find-the-highest-altitude/1732-find-the-highest-altitude.cpp",
           "sha": "938a5f0f778740e0b3c44f2e583691ac7e0aee11",
           "lastSyncedAt": "2026-10-31T10:50:17.631Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1752",
+      "title": "Check if Array Is Sorted and Rotated",
+      "slug": "check-if-array-is-sorted-and-rotated",
+      "problemName": "1752-check-if-array-is-sorted-and-rotated",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/",
+      "folderPath": "ankit-ydv25/1752-check-if-array-is-sorted-and-rotated/",
+      "readmePath": "ankit-ydv25/1752-check-if-array-is-sorted-and-rotated/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1752-check-if-array-is-sorted-and-rotated.cpp",
+          "path": "ankit-ydv25/1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.cpp",
+          "sha": "d8d6fb39642d1c76f28824640b603b04a8581374",
+          "lastSyncedAt": "2026-11-29T13:48:00.801Z"
         }
       ]
     },
