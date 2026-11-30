@@ -5,8 +5,28 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-19T18:33:54.197Z",
+  "updatedAt": "2026-11-30T13:17:21.913Z",
   "problems": [
+    {
+      "frontendId": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "problemName": "0680-valid-palindrome-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "folderPath": "ankit-ydv25/0680-valid-palindrome-ii/",
+      "readmePath": "ankit-ydv25/0680-valid-palindrome-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0680-valid-palindrome-ii.cpp",
+          "path": "ankit-ydv25/0680-valid-palindrome-ii/0680-valid-palindrome-ii.cpp",
+          "sha": "ca41ffe12f62333b73b30fe646d2e03267b03992",
+          "lastSyncedAt": "2026-11-30T13:17:21.913Z"
+        }
+      ]
+    },
     {
       "frontendId": "2007",
       "title": "Find Original Array From Doubled Array",
