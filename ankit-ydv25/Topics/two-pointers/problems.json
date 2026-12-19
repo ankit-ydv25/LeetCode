@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-30T13:17:21.913Z",
+  "updatedAt": "2026-12-19T11:55:55.726Z",
   "problems": [
     {
       "frontendId": "19",
@@ -224,6 +224,26 @@
           "path": "ankit-ydv25/1385-find-the-distance-value-between-two-arrays/1385-find-the-distance-value-between-two-arrays.cpp",
           "sha": "5fde64e0f9bf722b42ffca655ed690ae88a968a0",
           "lastSyncedAt": "2026-11-05T10:34:10.970Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "ankit-ydv25/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "ankit-ydv25/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
+          "path": "ankit-ydv25/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
+          "sha": "9a1e5d4c3c643bd95f9d920a6a22797937d3ae26",
+          "lastSyncedAt": "2026-12-19T11:55:55.726Z"
         }
       ]
     },
