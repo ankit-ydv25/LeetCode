@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-30T13:17:21.913Z",
+  "updatedAt": "2026-12-19T11:55:55.726Z",
   "problems": [
     {
       "frontendId": "13",
@@ -324,6 +324,26 @@
           "path": "ankit-ydv25/1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.cpp",
           "sha": "1de433a3abefbb64e69f88e7a7246d787175aae7",
           "lastSyncedAt": "2026-09-14T15:48:52.320Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "ankit-ydv25/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "ankit-ydv25/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.cpp",
+          "path": "ankit-ydv25/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.cpp",
+          "sha": "9a1e5d4c3c643bd95f9d920a6a22797937d3ae26",
+          "lastSyncedAt": "2026-12-19T11:55:55.726Z"
         }
       ]
     },
